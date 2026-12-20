@@ -1,35 +1,15 @@
-# VisionX25
+# BlueBird
 
-**Advancing AI Through Research, Open Data & Innovation**
+BlueBird is an independent open-source technology and research initiative based in Bangladesh. We explore artificial intelligence, machine learning, and computer vision through practical projects, shared resources, and reproducible experiments.
 
-VisionX25 is an independent open-source initiative based in Bogura, Bangladesh. We explore artificial intelligence, machine learning, and computer vision through practical projects, research experiments, and shared resources.
+## Featured project
 
-## Current project
+[OpenDatasets](https://github.com/iBlueBird/OpenDatasets) is an open-source catalog for discovering AI and machine learning datasets. Entries organize source links, citations, and licensing information where available. Metadata checks do not guarantee the quality, labels, or suitability of the underlying data.
 
-### [OpenDatasets](https://github.com/VisionX25/OpenDatasets)
-
-An open-source catalog for discovering machine learning datasets, browsing categories, and inspecting structured metadata and source references.
-
-- **27 dataset metadata records** as of 29 October 2026.
-- Search, category browsing, and individual dataset detail pages.
-- Metadata schema validation and automated catalog checks.
-- Built with React, TypeScript, and Python.
-
-Verification refers to metadata and cited sources. It does not guarantee the quality, labels, or suitability of the underlying datasets.
-
-[Explore the repository](https://github.com/VisionX25/OpenDatasets) · [Contribution guide](https://github.com/VisionX25/OpenDatasets/blob/main/CONTRIBUTING.md) · [Roadmap](https://github.com/VisionX25/OpenDatasets/blob/main/ROADMAP.md)
-
-## Focus
-
-- Artificial intelligence and machine learning
-- Computer vision and deep learning
-- Dataset discovery and metadata curation
-- Open-source tools and reproducible research
+[Browse the catalog](https://ibluebird.github.io/OpenDatasets/) · [Contribute](https://github.com/iBlueBird/OpenDatasets/blob/main/CONTRIBUTING.md) · [Report an issue](https://github.com/iBlueBird/OpenDatasets/issues)
 
 ## Get involved
 
-Suggest a dataset, report inaccurate metadata, improve documentation, or contribute code through [OpenDatasets issues](https://github.com/VisionX25/OpenDatasets/issues). Research experiments and future projects will be shared as they become available.
+Dataset suggestions, corrections, documentation improvements, and code contributions are welcome.
 
-## Follow our work
-
-[LinkedIn](https://www.linkedin.com/company/visionx25/) · [GitHub projects](https://github.com/orgs/VisionX25/repositories)
+[GitHub projects](https://github.com/orgs/iBlueBird/repositories) · [LinkedIn](https://www.linkedin.com/company/visionx25/)
